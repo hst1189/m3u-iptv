@@ -249,7 +249,7 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v2
         with:
-          python-version: '3.12.3'
+          python-version: '3.12'
       - name: Install dependencies
         run: pip install selenium requests futures eventlet aiohttp aiofiles asyncio
       - name: Run cctv
